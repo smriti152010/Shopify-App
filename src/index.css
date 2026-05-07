@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background-color: #e0f2fe; /* Light Blue Background */
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.Polaris-Page {
+  background: white !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Lavender Button Customization */
+.lavender-btn {
+  background-color: #e9d5ff !important; /* Lavender */
+  color: #6b21a8 !important; /* Deep Purple text */
+  border: 1px solid #d8b4fe !important;
+  transition: all 0.2s;
+}
+
+.lavender-btn:hover {
+  background-color: #ddd6fe !important;
+}
